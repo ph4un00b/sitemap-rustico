@@ -190,6 +190,7 @@
 2026-11-14T04:20:24Z,blog/esta_semana_en_rust/2026-11-11-this-week-in-rust
 2026-11-21T04:59:11Z,blog/esta_semana_en_rust/2026-11-18-this-week-in-rust
 2026-11-28T05:43:34Z,blog/esta_semana_en_rust/2026-11-25-this-week-in-rust
+2026-12-05T05:28:47Z,blog/esta_semana_en_rust/2026-12-02-this-week-in-rust
 2025-06-01T06:12:46-03:00,book/src/SUMMARY
 2023-09-28T21:31:58-03:00,book/src/appendix-00
 2025-04-19T13:06:53-03:00,book/src/appendix-01-keywords
