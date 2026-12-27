@@ -191,8 +191,9 @@
 2026-11-21T04:59:11Z,blog/esta_semana_en_rust/2026-11-18-this-week-in-rust
 2026-11-28T05:43:34Z,blog/esta_semana_en_rust/2026-11-25-this-week-in-rust
 2026-12-05T05:28:47Z,blog/esta_semana_en_rust/2026-12-02-this-week-in-rust
-2026-12-12T13:09:15Z,blog/esta_semana_en_rust/2026-12-09-this-week-in-rust
+2026-12-20T22:35:07-03:00,blog/esta_semana_en_rust/2026-12-09-this-week-in-rust
 2026-12-19T03:21:21Z,blog/esta_semana_en_rust/2026-12-16-this-week-in-rust
+2026-12-26T03:59:21Z,blog/esta_semana_en_rust/2026-12-23-this-week-in-rust
 2025-06-01T06:12:46-03:00,book/src/SUMMARY
 2023-09-28T21:31:58-03:00,book/src/appendix-00
 2025-04-19T13:06:53-03:00,book/src/appendix-01-keywords
@@ -311,11 +312,10 @@
 2026-11-24T16:34:03+01:00,book/src/ch21-03-graceful-shutdown-and-cleanup
 2023-04-04T19:14:02-06:00,book/src/foreword
 2025-06-01T05:28:09-03:00,book/src/title-page
-2026-11-09T03:59:51-03:00,home/src/pages/aprende
-2026-08-19T01:07:41-06:00,home/src/pages/blog
-2026-11-02T23:27:44-03:00,home/src/pages/communities
+2026-12-26T06:35:38-03:00,home/src/pages/aprende
+2026-12-26T06:35:38-03:00,home/src/pages/communities
 2026-11-22T03:57:26-03:00,home/src/pages/contributors
 2026-10-21T00:26:53-03:00,home/src/pages/events
-2026-11-09T02:53:09-03:00,home/src/pages/index
-2026-08-19T01:07:41-06:00,home/src/pages/mod
+2026-12-26T06:35:38-03:00,home/src/pages/index
+2026-12-26T01:21:35-03:00,home/src/pages/mod
 2025-10-07T21:52:56-03:00,home/src/pages/projects
